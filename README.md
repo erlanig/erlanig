@@ -1,12 +1,15 @@
 <div align="center">
 
+<!-- HEADER WAVE (animated) -->
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header&animation=twinkling)
+
 <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" width="0" height="0"/>
 
 <!-- TYPING SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Hi+There!+I'm+Erlan+Irhab+Ghalib+%F0%9F%91%8B;System+Developer+%26+Data+Engineer;Cloud+Computing+Enthusiast;Data+Engineering+Specialist;Building+Scalable+Systems+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <!-- KUCING SAPI: belang hitam-putih, love berdetak di perut -->
-<img src="cow-cat.svg" width="190" alt="Kucing belang sapi dengan love di perut"/>
+<img src="cow-cat%20(1).svg" width="190" alt="Kucing belang sapi dengan love di perut"/>
 
 <br/>
 
@@ -33,7 +36,7 @@
 </picture>
 
 <!-- KUCING SAPI JALAN-JALAN -->
-<img src="cow-cat-walk.svg" width="100%" alt="Kucing belang sapi berjalan sambil bilang moo~ meow~"/>
+<img src="cow-cat-walk%20(1).svg" width="100%" alt="Kucing belang sapi berjalan sambil bilang moo~ meow~"/>
 
 </div>
 
