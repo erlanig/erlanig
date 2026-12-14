@@ -1,18 +1,19 @@
 <div align="center">
 
-<!-- HEADER: SVG inline via shields - GUARANTEED WORKS -->
+<!-- HEADER WAVE (animated) -->
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header&animation=twinkling)
+
 <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" width="0" height="0"/>
 
-<!-- TYPING SVG - demolab is 100% reliable -->
+<!-- TYPING SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Hi+There!+I'm+Erlan+Irhab+Ghalib+%F0%9F%91%8B;System+Developer+%26+Data+Engineer;Cloud+Computing+Enthusiast;Data+Engineering+Specialist;Building+Scalable+Systems+%F0%9F%9A%80)](https://git.io/typing-svg)
 
-<!-- ANIMATED CAT - from raw.githubusercontent, proven works on GitHub -->
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Cat.png" width="80"/>
-&nbsp;&nbsp;
+<!-- KUCING SAPI: belang hitam-putih, love berdetak di perut -->
+<img src="assets/cow-cat.svg" width="190" alt="Kucing belang sapi dengan love di perut"/>
 
 <br/>
 
-<!-- SOCIAL BADGES - shields.io ALWAYS works -->
+<!-- SOCIAL BADGES -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erlanig/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/erlanirhab/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:erlanig221@gmail.com)
@@ -23,47 +24,52 @@
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
-<!-- ANIMATED SNAKE - from platane/snk, works when GitHub Actions is set up -->
+<!-- ANIMATED SNAKE -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
-  <img alt="snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
+
+<!-- KUCING SAPI JALAN-JALAN -->
+<img src="assets/cow-cat-walk.svg" width="100%" alt="Kucing belang sapi berjalan sambil bilang moo~ meow~"/>
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 👨‍💼 About Me
 
 <img align="right" src="https://media.giphy.com/media/13CoXDiaCcCoyk/giphy.gif" width="200" alt="cat catan"/>
 
 ```yaml
-name        : Erlan Irhab Ghalib
-role        : System Developer & Data Engineer (MT)
-company     : PT Bukaka Teknik Utama, Tbk
-education   : Informatics @ Diponegoro University
-bootcamp    : Bangkit Academy Batch 1 - Cloud Computing 2024
+name        : Erlan Irhab Ghalib
+role        : System Developer & Data Engineer (MT)
+company     : PT Bukaka Teknik Utama, Tbk
+education   : Informatics @ Diponegoro University
+bootcamp    : Bangkit Academy Batch 1 - Cloud Computing 2024
 
-experience  :
-  ↳ Data Analyst Intern      @ PT Bank Syariah Indonesia, Tbk
-  ↳ Cloud Infra Engineer     @ PT Helios Informatika Nusantara
-  ↳ IoT Engineer Intern      @ PT Kalbe Farma, Tbk
-  ↳ Software Engineer Intern @ Rejeki Toyota
+experience  :
+  ↳ Data Analyst Intern      @ PT Bank Syariah Indonesia, Tbk
+  ↳ Cloud Infra Engineer     @ PT Helios Informatika Nusantara
+  ↳ IoT Engineer Intern      @ PT Kalbe Farma, Tbk
+  ↳ Software Engineer Intern @ Rejeki Toyota
+
+mascot      : Moo-Meow, kucing belang sapi (love-nya selalu berdetak 🐄🐱)
 
 ask_me_about:
-  - Software Engineering
-  - Cloud Architecture
-  - Data Engineering & Pipelines
+  - Software Engineering
+  - Cloud Architecture
+  - Data Engineering & Pipelines
 ```
 
 <br clear="right"/>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## ⏱️ Coding Activity
 
@@ -73,22 +79,26 @@ ask_me_about:
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<!-- streak-stats.demolab.com is more stable than herokuapp -->
 ![GitHub Streak](https://streak-stats.demolab.com/?user=erlanig&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA)
 
 </div>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erlanig&theme=tokyonight" width="90%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=erlanig&theme=tokyonight" width="90%" />
 </p>
 
----
+<!-- GRAFIK AKTIVITAS (animasi garis) -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=erlanig&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF&area=true&area_color=A78BFA&hide_border=true" width="95%" alt="Activity graph"/>
+</p>
+
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🛠️ Tech Stack
 
@@ -146,7 +156,7 @@ ask_me_about:
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🔭 Current Focus
 
@@ -160,7 +170,7 @@ ask_me_about:
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🏆 Achievements
 
@@ -173,7 +183,7 @@ ask_me_about:
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🌐 Languages I Use
 
@@ -188,11 +198,11 @@ ask_me_about:
 
 </div>
 
----
+<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
-<!-- ANIMATED QUOTE - reliable -->
+<!-- QUOTE -->
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 <br/>
