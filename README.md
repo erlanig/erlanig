@@ -9,7 +9,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&height=60&lines=Hi+There!+I'm+Erlan+Irhab+Ghalib+%F0%9F%91%8B;System+Developer+%26+Data+Engineer;Cloud+Computing+Enthusiast;Data+Engineering+Specialist;Building+Scalable+Systems+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <!-- KUCING SAPI: belang hitam-putih, love berdetak di perut -->
-<img src="assets/cow-cat.svg" width="190" alt="Kucing belang sapi dengan love di perut"/>
+<img src="cow-cat.svg" width="190" alt="Kucing belang sapi dengan love di perut"/>
 
 <br/>
 
@@ -24,7 +24,7 @@
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
@@ -36,11 +36,11 @@
 </picture>
 
 <!-- KUCING SAPI JALAN-JALAN -->
-<img src="assets/cow-cat-walk.svg" width="100%" alt="Kucing belang sapi berjalan sambil bilang moo~ meow~"/>
+<img src="cow-cat-walk.svg" width="100%" alt="Kucing belang sapi berjalan sambil bilang moo~ meow~"/>
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 👨‍💼 About Me
 
@@ -69,7 +69,7 @@ ask_me_about:
 
 <br clear="right"/>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## ⏱️ Coding Activity
 
@@ -79,7 +79,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 📊 GitHub Stats
 
@@ -98,7 +98,7 @@ ask_me_about:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=erlanig&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF&area=true&area_color=A78BFA&hide_border=true" width="95%" alt="Activity graph"/>
 </p>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🛠️ Tech Stack
 
@@ -156,7 +156,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🔭 Current Focus
 
@@ -170,7 +170,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🏆 Achievements
 
@@ -183,7 +183,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 ## 🌐 Languages I Use
 
@@ -198,7 +198,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="assets/spots-divider.svg" width="100%" alt=""/></div>
+<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
 
 <div align="center">
 
