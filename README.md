@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- HEADER WAVE (animated) -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header&animation=twinkling)
-
 <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" width="0" height="0"/>
 
 <!-- TYPING SVG -->
