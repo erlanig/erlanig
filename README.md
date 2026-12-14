@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- HEADER WAVE (animated) -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=header&animation=twinkling)
-
 <img src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/welcome.png" width="0" height="0"/>
 
 <!-- TYPING SVG -->
@@ -24,7 +21,7 @@
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 <div align="center">
 
@@ -40,7 +37,7 @@
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 👨‍💼 About Me
 
@@ -59,7 +56,7 @@ experience  :
   ↳ IoT Engineer Intern      @ PT Kalbe Farma, Tbk
   ↳ Software Engineer Intern @ Rejeki Toyota
 
-mascot      : Moo-Meow, kucing belang sapi (love-nya selalu berdetak 🐄🐱)
+mascot      : Moo-Meow, kucing belang sapi
 
 ask_me_about:
   - Software Engineering
@@ -69,7 +66,7 @@ ask_me_about:
 
 <br clear="right"/>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## ⏱️ Coding Activity
 
@@ -79,7 +76,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 📊 GitHub Stats
 
@@ -98,7 +95,7 @@ ask_me_about:
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=erlanig&bg_color=0D1117&color=A78BFA&line=A78BFA&point=FFFFFF&area=true&area_color=A78BFA&hide_border=true" width="95%" alt="Activity graph"/>
 </p>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 🛠️ Tech Stack
 
@@ -156,7 +153,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 🔭 Current Focus
 
@@ -170,7 +167,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 🏆 Achievements
 
@@ -183,7 +180,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 ## 🌐 Languages I Use
 
@@ -198,7 +195,7 @@ ask_me_about:
 
 </div>
 
-<div align="center"><img src="spots-divider.svg" width="100%" alt=""/></div>
+---
 
 <div align="center">
 
